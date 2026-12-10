@@ -1,5 +1,10 @@
 # mc_rtc Robot Tools
 
+> **CALL-M line.** This fork's default branch `callm` is the version CALL-M (a UR5e on a TriOrb base, run by
+> the mc_rtc controller CallmWbc) uses; `main` mirrors isri-aist's `main`. The commits each NUC image was built from
+> are tagged `callm-nuc-<date>`. On top of isri-aist, `callm` adds the wrist mount tool `callm_eef_mount` (module
+> `CallMEefMount`) and a Robotiq gripper that no longer needs the Hand-E description.
+
 This repository contains `mc_rtc` robot modules for tools — end-effectors, sensors, and other peripherals — that can be attached to any robot supported by the `mc_rtc` framework.
 
 Each tool lives in its own top-level folder and is built as an independent, opt-in CMake module. A tool is either self-contained (ships its own URDF/meshes) or depends on an official ROS description package for its geometry — see [Available Robot Tools](#available-robot-tools) below.
